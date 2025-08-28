@@ -15,7 +15,7 @@ let lastBatSound = 0;
 
   const GROUND_HEIGHT = 2;
   const GROUND_Y = H - GROUND_HEIGHT;
-  const MAX_SCORE = 30;
+  const MAX_SCORE = 20;
 
   let running = true, over = false, frame = 0, score = 0;
   let screenShake = 0;
@@ -991,5 +991,6 @@ addEventListener('touchstart', e=>{
     playSound(350, 120, 'sine'); // som de pulo
   }
 }, { passive:false });
+
 
 loop();
